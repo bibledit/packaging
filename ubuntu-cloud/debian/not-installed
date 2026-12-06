@@ -1,0 +1,8 @@
+usr/share/bibledit-cloud/obj-*
+usr/share/bibledit-cloud/CMakeLists.txt
+usr/share/bibledit-cloud/fonts/Cardo-Regular.ttf
+usr/share/bibledit-cloud/fonts/Esteban-License(OFL).txt
+usr/share/bibledit-cloud/fonts/Esteban-Regular.ttf
+usr/share/bibledit-cloud/fonts/Montserrat-License(OFL).txt
+usr/share/bibledit-cloud/fonts/SIL-Licenses.txt
+usr/share/bibledit-cloud/unittest*

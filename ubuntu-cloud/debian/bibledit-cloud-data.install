@@ -77,7 +77,6 @@ usr/share/bibledit-cloud/search
 usr/share/bibledit-cloud/sendreceive
 usr/share/bibledit-cloud/session
 usr/share/bibledit-cloud/setup
-usr/share/bibledit-cloud/slip
 usr/share/bibledit-cloud/sources
 usr/share/bibledit-cloud/sqlite
 usr/share/bibledit-cloud/statistics
@@ -99,3 +98,5 @@ usr/share/bibledit-cloud/versification
 usr/share/bibledit-cloud/webbb
 usr/share/bibledit-cloud/webserver
 usr/share/bibledit-cloud/workspace
+usr/share/bibledit-cloud/nlohmann/readme.txt
+usr/share/bibledit-cloud/fonts

@@ -9,7 +9,8 @@ Uploaders: Jonathan Marsden <jmarsden@fastmail.fm>,
 Build-Depends: debhelper (>= 10), patchutils (>= 0.2.25), pkg-config, rcs,
  cmake, libcurl4-openssl-dev, libssl-dev, zip, unzip,
  libmimetic-dev, dh-autoreconf, dh-sequence-systemd, libxml2-dev,
- libutf8proc-dev, libgumbo-dev, libtidy-dev, libicu-dev
+ libutf8proc-dev, libgumbo-dev, libtidy-dev, libicu-dev, libsword-dev,
+ libmicrohttpd-dev
 Standards-Version: 3.9.8
 Homepage: http://bibledit.org
 Vcs-Git: git://github.com/bibledit/debian-alioth-bibledit-cloud.git
